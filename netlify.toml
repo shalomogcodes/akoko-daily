@@ -1,0 +1,14 @@
+# The repository currently contains only README.md: there is no package.json,
+# framework, or source code, so there is nothing to build. Netlify publishes the
+# repository root as-is.
+#
+# Once the app code is pushed, update these settings to match it, e.g. for a
+# Vite app using npm:
+#   command = "npm run build"
+#   publish = "dist"
+# and add a Node version if needed:
+#   [build.environment]
+#   NODE_VERSION = "22"
+
+[build]
+  publish = "."
